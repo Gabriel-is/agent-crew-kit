@@ -11,6 +11,7 @@ It's the free starter kit from *One builder, a dozen agents*, a field guide to h
 | [`templates/session-brief.md`](templates/session-brief.md) | Shared rules for every session, plus a per-session brief: one-line goal, state of the code, files to read, steps, what "done" means. Paste it as a session's first message. |
 | [`templates/NEXT.md`](templates/NEXT.md) | A hand-off note each session keeps current, so a fresh session can pick up after a reset or usage cap without asking anything. |
 | [`scripts/build-turn.ps1`](scripts/build-turn.ps1) | Lets at most 2 `cargo` builds run at once across the whole PC, at below-normal priority. Twelve sessions compiling at once will otherwise peg every core. |
+| [`scripts/build-turn.sh`](scripts/build-turn.sh) | The same for Linux and macOS: two `flock` slots, `nice -n 10`, 4 jobs each. macOS needs `flock` from Homebrew. Set `BUILD_TURN_DIR` to change where the lock files live. |
 | [`conventions/bus-and-locks.md`](conventions/bus-and-locks.md) | How sessions talk: messages, memories and locks with TTLs, for shared resources like a GPU or a test device. |
 | [`checklist.md`](checklist.md) | Checklist for starting a multi-session project: machine, repo, coordination, the human's job, after each release. |
 
