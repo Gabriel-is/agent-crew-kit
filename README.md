@@ -26,7 +26,7 @@ It's the free starter kit from *One builder, a dozen agents*, a field guide to h
 
 The kit is the "what". The field guide is the "why" and "how": ten chapters, each starting from a real failure (version collisions, nine builds freezing the desktop, a session reverting another's work, the system drive filling to 0 bytes), then the rule, then exactly how to apply it. It closes with the real numbers from scrub.
 
-**[Get the guide](https://polar.sh/tobe)** · pay what you want, from $9.
+**[The guide](https://polar.sh/tobe)** · pay what you want, from $9. Launching December 2026. Star or watch this repo to hear when it's out.
 
 ## License
 
