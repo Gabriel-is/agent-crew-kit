@@ -31,4 +31,4 @@ The kit is the "what". The field guide is the "why" and "how": ten chapters, eac
 
 ## License
 
-MIT. Use it, change it, ship with it.
+AGPL-3.0. Use it and change it; share your changes under the same license.
